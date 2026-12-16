@@ -8,4 +8,4 @@ AppTemperature.java：畫面和按鈕事件
 Temperature.java：計算類別，負責攝氏轉華氏與判斷體感溫度
 作者
 資管一 你的姓名 洪煜傑
-<img src="docs/v1.png">
+<img src="screenshot.png">
